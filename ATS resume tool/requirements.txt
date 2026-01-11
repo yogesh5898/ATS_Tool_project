@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-openai
+pypdf
+python-docx
+pandas
+plotly
+python-dotenv
+# For extracting text from generic files if needed, or other utils
